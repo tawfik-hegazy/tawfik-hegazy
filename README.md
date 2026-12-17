@@ -1,8 +1,8 @@
-<img src="./assets/hero.svg" width="100%" alt="Tawfik Hegazy. Web apps, data models and machines that move. Looking for a software, data or AI internship.">
+<img src="./assets/hero.svg" width="100%" alt="Tawfik Hegazy. Web apps, data models and machines that move. Looking for a software, data, AI or cybersecurity internship.">
 
 Third-year Computer Science & Information Systems student at Egyptian Chinese University in Cairo (expected June 2028).
 
-**Looking for a software, data , Ai or Cybersecurity internship.**
+**Looking for a software, data, AI or cybersecurity internship.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tawfik-hegazy-23229b283)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy9@gmail.com)
