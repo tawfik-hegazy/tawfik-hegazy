@@ -1,10 +1,8 @@
-![Tawfik Hegazy: CS student at Egyptian Chinese University, Cairo](./banner.svg)
+<img src="./assets/hero.svg" width="100%" alt="Tawfik Hegazy. Web apps, data models and machines that move. Looking for a software, data or AI internship.">
 
-# Hi, I'm Tawfik Hegazy 👋
+Third-year Computer Science & Information Systems student at Egyptian Chinese University in Cairo (expected June 2028).
 
-**Computer Science Student · Full-Stack Developer (MEAN) · Data Analytics & Machine Learning**
-
-Third-year Computer Science & Information Systems student at Egyptian Chinese University in Cairo (expected June 2028). I build web apps, data and ML pipelines, and hardware. **Looking for a software, data or AI internship.**
+**Looking for a software, data or AI internship.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tawfik-hegazy-23229b283)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy9@gmail.com)
@@ -12,14 +10,24 @@ Third-year Computer Science & Information Systems student at Egyptian Chinese Un
 
 ## Featured projects
 
-### 🍽️ Qflip: QR ordering & payment platform
+<img src="./assets/qflip.svg" width="100%" alt="Qflip: QR ordering and payment platform">
+
+<details>
+<summary>Details and stack</summary>
+
 Restaurant SaaS, co-developed with 1 teammate. Guests scan a table QR code, order and pay by card with no account, and kitchen and waiter screens update live.
 - We defined the requirements, architecture and UI design; built with AI-assisted development under our direction.
 - Deployed on Render, with GitHub Actions CI running 550+ automated tests. Payments run in Paymob test mode.
 
 `Angular` `TypeScript` `Node.js` `Express` `MongoDB Atlas` `Socket.IO` `Paymob` `Cloudinary`
 
-### 🛰️ AstroVitals: crew health console
+</details>
+
+<img src="./assets/astrovitals.svg" width="100%" alt="AstroVitals: astronaut crew health console">
+
+<details>
+<summary>Details and stack</summary>
+
 NASA Space Apps Challenge 2026, Cairo (Team Toy Story, 5 members). Offline prototype for astronaut health monitoring.
 - DIY wrist wearable streaming heart rate, SpO2 and motion every second to a dashboard with personal-baseline alerts.
 - On simulated 180-day data, drift detection gave 0.48 false alarms per 100 days, versus 19.8 for a simple threshold rule.
@@ -27,26 +35,46 @@ NASA Space Apps Challenge 2026, Cairo (Team Toy Story, 5 members). Offline proto
 
 `ESP32-C3` `FastAPI` `SQLite` `Ollama` `ChromaDB`
 
-### 🛡️ Network intrusion detection with Apache Spark
+</details>
+
+<img src="./assets/intrusion.svg" width="100%" alt="Network intrusion detection with Apache Spark">
+
+<details>
+<summary>Details and stack</summary>
+
 Big Data course project (team of 6) on 2.83M network flows from CICIDS2017.
 - Random Forest on the held-out test set: ROC AUC 0.9989, 95.8% attack recall, 99.2% precision, 0.16% false-positive rate.
 - 4-page Power BI dashboard with about 50 DAX measures.
 
 `PySpark` `MLlib` `Power BI` `DAX`
 
-### 📉 Telecom customer churn prediction
+</details>
+
+<img src="./assets/churn.svg" width="100%" alt="Telecom customer churn prediction">
+
+<details>
+<summary>Details and stack</summary>
+
 - Pipeline on 3,333 accounts comparing 4 classifiers; the best reached 97.60% accuracy and 91.01% F1.
 - Multi-page Power BI dashboard of the main churn drivers.
 
 `Python` `Scikit-Learn` `Pandas` `Power BI`
 
-### 🏎️ F1-style RC racing car (Team Lightning McQueen)
+</details>
+
+<img src="./assets/rccar.svg" width="100%" alt="F1-style RC racing car, 1st place Global Robotics Challenge finals">
+
+<details>
+<summary>Details and stack</summary>
+
 Team of 8. I selected the components and designed the electrical system.
 - 🥇 1st place, Global Robotics Challenge finals (Riyadh, Dec 2025)
 - 🥈 2nd place, GRC Egypt (May 2025)
 - 🏅 Excellence and Creativity Award, EVs Electrify! Egypt / FITIC 2025
 
 `Brushless motor` `ESC` `Servo` `2.4 GHz radio`
+
+</details>
 
 ### More projects
 
