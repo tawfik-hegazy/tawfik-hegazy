@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Tawfik Hegazy. Web apps, data models and machines that move. Looking for a cybersecurity internship.">
+<img src="./assets/hero.svg" width="100%" alt="Tawfik Hegazy. Network security, web apps and machines that move. Looking for a cybersecurity internship.">
 
 Third-year Computer Science & Information Systems student at Egyptian Chinese University in Cairo (expected June 2028).
 
@@ -10,7 +10,7 @@ Security work so far:
 - **IT training at Petrojet** covering networking and firewalls
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tawfik-hegazy-23229b283)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy9@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy.dev@gmail.com)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tawfik_Hegazy0_0)
 
 ## Featured projects
