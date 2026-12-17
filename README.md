@@ -1,204 +1,113 @@
-<div align="center">
+![Tawfik Hegazy: CS student at Egyptian Chinese University, Cairo](./banner.svg)
 
-![banner](./banner.svg)
+# Hi, I'm Tawfik Hegazy 👋
 
-</div>
+**Computer Science Student · Full-Stack Developer (MEAN) · Data Analytics & Machine Learning**
 
----
+Third-year Computer Science & Information Systems student at Egyptian Chinese University in Cairo (expected June 2028). I build web apps, data and ML pipelines, and hardware. **Looking for a software, data or AI internship.**
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tawfik-hegazy-23229b283)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy9@gmail.com)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tawfik_Hegazy0_0)
 
-<!-- Tech Badges -->
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-%235586A4.svg?style=for-the-badge&logo=opengl&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white)
-![Autodesk](https://img.shields.io/badge/Fusion%20360-%23E2511A.svg?style=for-the-badge&logo=autodesk&logoColor=white)
+## Featured projects
 
-</div>
+### 🍽️ Qflip: QR ordering & payment platform
+Restaurant SaaS, co-developed with 1 teammate. Guests scan a table QR code, order and pay by card with no account, and kitchen and waiter screens update live.
+- We defined the requirements, architecture and UI design; built with AI-assisted development under our direction.
+- Deployed on Render, with GitHub Actions CI running 550+ automated tests. Payments run in Paymob test mode.
 
----
+`Angular` `TypeScript` `Node.js` `Express` `MongoDB Atlas` `Socket.IO` `Paymob` `Cloudinary`
 
-## 🧠 About Me
+### 🛰️ AstroVitals: crew health console
+NASA Space Apps Challenge 2026, Cairo (Team Toy Story, 5 members). Offline prototype for astronaut health monitoring.
+- DIY wrist wearable streaming heart rate, SpO2 and motion every second to a dashboard with personal-baseline alerts.
+- On simulated 180-day data, drift detection gave 0.48 false alarms per 100 days, versus 19.8 for a simple threshold rule.
+- Offline RAG assistant over 393 NASA and CSA passages: right document retrieved for 97% of answerable test questions, with 100% valid citations.
 
-```bash
-$ whoami
-> Tawfik Hegazy — CS Student @ Egyptian Chinese University (ECU), Cairo 🇪🇬
-> 2nd-Year Computer Science | Full-Stack Developer | Embedded Systems Engineer
-> Freelancer on Fiverr | UAV Builder | Hackathon Competitor
-```
+`ESP32-C3` `FastAPI` `SQLite` `Ollama` `ChromaDB`
 
-- 🚀 Built a **MQ-9 Reaper-inspired UAV drone** that achieved a **flawless first flight** on its debut test
-- 🏎️ Secured **2nd Place** in the Formula One Engineering Competition
-- 🌍 Competed in the **NASA Space Apps Hackathon** — led frontend UX/UI
-- 💼 Completed a **90-hour NTI-certified Web Development Internship**
-- 🛰️ Active member of **space f(x) / f(x) Robotics** technical team
-- 📡 Currently mastering **Computer Networks** (Kurose & Ross) + CompTIA **Network+/Security+**
+### 🛡️ Network intrusion detection with Apache Spark
+Big Data course project (team of 6) on 2.83M network flows from CICIDS2017.
+- Random Forest on the held-out test set: ROC AUC 0.9989, 95.8% attack recall, 99.2% precision, 0.16% false-positive rate.
+- 4-page Power BI dashboard with about 50 DAX measures.
 
----
+`PySpark` `MLlib` `Power BI` `DAX`
 
-## 📊 At a Glance
+### 📉 Telecom customer churn prediction
+- Pipeline on 3,333 accounts comparing 4 classifiers; the best reached 97.60% accuracy and 91.01% F1.
+- Multi-page Power BI dashboard of the main churn drivers.
 
-<div align="center">
+`Python` `Scikit-Learn` `Pandas` `Power BI`
 
-![stats](./stats.svg)
+### 🏎️ F1-style RC racing car (Team Lightning McQueen)
+Team of 8. I selected the components and designed the electrical system.
+- 🥇 1st place, Global Robotics Challenge finals (Riyadh, Dec 2025)
+- 🥈 2nd place, GRC Egypt (May 2025)
+- 🏅 Excellence and Creativity Award, EVs Electrify! Egypt / FITIC 2025
 
-</div>
+`Brushless motor` `ESC` `Servo` `2.4 GHz radio`
 
----
+### More projects
 
-## 🛠️ Technical Skills
+| Project | What it is | Built with |
+|---|---|---|
+| [SecOps Hub](https://github.com/tawfik-hegazy/secops-hub) | Security vulnerability and incident tracking platform (team of 10). I co-authored the IEEE 830 requirements spec. | IEEE 830 SRS, UML, Jira |
+| Combat Robotics Battle Bot | 🥇 1st place among 10+ teams, ECU Innovation Club | Arduino, Embedded C |
+| Robo Dog | Emotive quadruped with 12 servos and OLED faces (team project) | Arduino, PCA9685, Bluetooth |
+| Executive Sales Dashboard | Star schema over 121,318 sales line items | Power BI, DAX |
+| Educational Center Platform | Course catalog, enrollment and shopping cart | MEAN, JWT |
+| Ethernet Multi-Protocol Gateway | Captures custom UDP datagrams and forwards them over TCP | Arduino, Python |
 
-<div align="center">
+## Skills
 
-![skills](./skills.svg)
+**Languages**
 
-</div>
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![Embedded C](https://img.shields.io/badge/Embedded%20C-555555?style=flat-square)
 
----
+**Web & backend**
 
-## 🚀 Featured Projects
-
-### ✈️ MQ-9 Reaper-Inspired UAV Drone
-> **Domain:** Aerospace Engineering · Embedded Systems · Robotics  
-> **Team:** space f(x) / f(x) Robotics
-
-- Collaborative hardware design, component assembly, and flight telemetry execution
-- Achieved a **flawless first flight** on its very first test attempt
-- Microcontrollers: **Arduino + ESP32** for wireless networking and sensor integration
-
-![Aerospace](https://img.shields.io/badge/Aerospace-Engineering-%230d1117.svg?style=flat-square&color=58a6ff)
-![Embedded](https://img.shields.io/badge/Embedded-Systems-%230d1117.svg?style=flat-square&color=bc8cff)
-![First Flight](https://img.shields.io/badge/🏆-Flawless%20First%20Flight-%230d1117.svg?style=flat-square&color=3fb950)
-
----
-
-### 🛒 BigBoyZ RC — E-Commerce Platform & Dashboard
-> **Stack:** MongoDB · Express.js · Angular · Node.js (MEAN)
-
-- Custom **administrative dashboard** for inventory and product management
-- Product specification **catalog management** system
-- **Secure encrypted authentication** and login modules
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
----
-
-### 🗿 Giza Pyramids & Museum — 3D Interactive Simulation
-> **Stack:** C++ · OpenGL · FreeGLUT
-
-- Structurally accurate **real-time 3D interactive simulation** of the Giza plateau
-- Low-level rendering: **camera matrix optimization**, lighting engine, vertex pipeline
-- Pure OpenGL — no game engines, no shortcuts
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
-
----
-
-### 🚀 NASA Hackathon — "Is It The Lunch Day?"
-> **Type:** Interactive weather forecasting web app · NASA Space Apps Challenge
-
-- **Led the entire frontend UX and UI** code implementation
-- Real-time meteorological data pulling and weather forecast modeling
-- Dynamic telemetry layout with live data visualization
-
-![NASA](https://img.shields.io/badge/NASA-Space%20Apps%20Hackathon-0B3D91?style=flat-square&logo=nasa&logoColor=white)
-![Frontend](https://img.shields.io/badge/Role-Frontend%20Lead-58a6ff?style=flat-square)
-
----
-
-### 🏎️ Formula One Engineering Competition
-> **Domain:** Automotive Hardware Systems · Robotics
-
-- Co-engineered and physically optimized an **F1 racing chassis and mechanics**
-- Competed against top university engineering teams in Egypt
-- **🥈 Secured 2nd Place overall**
-
-![F1](https://img.shields.io/badge/🥈-2nd%20Place%20Overall-d29922?style=flat-square)
-![Fusion360](https://img.shields.io/badge/Autodesk-Fusion%20360-E2511A?style=flat-square&logo=autodesk&logoColor=white)
-
----
-
-### 🎓 Educational Center Platform
-> **Stack:** MongoDB · Express.js · Angular · Node.js (MEAN)
-
-- Commercial **e-learning web platform** with course storefront and sales module
-- Complete **user identity management** system
-- Secure **authentication routing gates** with JWT
-
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![E-Learning](https://img.shields.io/badge/Type-E--Learning%20Platform-3fb950?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
----
+**Data & AI**
 
-### 💼 NTI Web Development Internship Project
-> **Stack:** MEAN Stack · **Certified by National Telecommunication Institute (NTI)**
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG%20%7C%20Ollama%20%7C%20ChromaDB-6E40C9?style=flat-square)
 
-- Built during a rigorous **90-hour professional internship**
-- Advanced **RESTful API routing** and **NoSQL schema persistence**
-- Responsive frontend component design and architecture
+**Embedded & tools**
 
-![NTI](https://img.shields.io/badge/NTI-Certified%20Internship-58a6ff?style=flat-square)
-![Hours](https://img.shields.io/badge/Duration-90%20Hours-3fb950?style=flat-square)
-![MEAN](https://img.shields.io/badge/Stack-MEAN-bc8cff?style=flat-square)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
+## Experience
 
-## 🔧 Hardware & CAD Engineering
+| When | Role | Highlights |
+|---|---|---|
+| Aug – Sep 2026 | Data Analysis Using AI Trainee, Orange Digital Center Egypt & D-HUB | Churn model on 7,043 records; minority-class recall from 52% to 80% |
+| Aug 2026 | IT Trainee, Petrojet | 44-hour program: networking, firewalls, SAP |
+| Dec 2025 – May 2026 | Web Development Intern, National Telecommunication Institute | 2 full-stack MEAN apps; JWT auth and role-based access control |
+| Dec 2025 – Present | Programming Instructor & CS Tutor | Taught C++, OOP, algorithms and Arduino to 20+ students |
 
-| Domain | Tools & Skills |
-|---|---|
-| **Microcontrollers** | Arduino, ESP32 — wireless networking, sensor integration, firmware |
-| **3D Modeling** | Autodesk Fusion 360 — sumo robot chassis, component shields, structural design |
-| **Aerospace** | UAV assembly, flight telemetry, component testing |
-| **Motorsport** | F1-class chassis engineering, mechanical optimization |
+## Community & competitions
 
----
-
-## 📡 Networking & Infrastructure
-
-```
-CompTIA Network+ aligned  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░  78%
-CompTIA Security+ aligned ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░  75%
-
-Topics: Advanced Subnetting · Packet Routing Analysis
-        Traffic Mitigation · Cryptographic Baselines
-        OSI Model Deep Dive (Kurose & Ross)
-```
-
----
-
-## 📚 Currently Learning
-
-- 🌐 **Computer Networks** — deep-diving OSI layers, TCP/IP, DHCP, routing protocols
-- 🔐 **CompTIA Security+** — cryptography, network defense, threat modeling
-- ⚡ **Advanced ESP32** — real-time wireless sensor meshes
-
----
-
-## 📫 Connect
-
-<div align="center">
-
-[![Fiverr](https://img.shields.io/badge/Fiverr-@tawfik__hegazy-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/tawfik_hegazy)
-[![University](https://img.shields.io/badge/Egyptian%20Chinese%20University-ECU-c9222a?style=for-the-badge)](https://ecu.edu.eg)
-[![Location](https://img.shields.io/badge/Cairo-Egypt%20🇪🇬-d29922?style=for-the-badge)](https://maps.google.com/?q=Cairo,Egypt)
-
-</div>
-
----
-
-<div align="center">
-
-*"Build it. Test it. Fly it."* — space f(x) Robotics team motto
-
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=tawfik-hegazy.tawfik-hegazy)
-
-</div>
+- 👨‍🏫 **ICPC x ECU mentor and ECPC contestant** (Oct 2026 – present): mentored 13 students in C++ data structures
+- 🚀 **NASA Space Apps Challenge** 2026 (AstroVitals) and 2025 ("Is It The Lunch Day?")
+- ✈️ **ICMTC 2025 UAV Challenge**: hardware and component sourcing for an MQ-9-inspired UAV
