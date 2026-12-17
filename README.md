@@ -1,14 +1,32 @@
-<img src="./assets/hero.svg" width="100%" alt="Tawfik Hegazy. Web apps, data models and machines that move. Looking for a software, data, AI or cybersecurity internship.">
+<img src="./assets/hero.svg" width="100%" alt="Tawfik Hegazy. Web apps, data models and machines that move. Looking for a cybersecurity internship.">
 
 Third-year Computer Science & Information Systems student at Egyptian Chinese University in Cairo (expected June 2028).
 
-**Looking for a software, data, AI or cybersecurity internship.**
+**My focus is cybersecurity, and I'm looking for a cybersecurity internship.** I'm also open to software, data and AI roles.
+
+Security work so far:
+- **Network intrusion detection** with Apache Spark on 2.83M network flows (team of 6)
+- **SecOps Hub**, a vulnerability and incident tracking platform: co-authored its IEEE 830 requirements spec (team of 10)
+- **IT training at Petrojet** covering networking and firewalls
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tawfik-hegazy-23229b283)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy9@gmail.com)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tawfik_Hegazy0_0)
 
 ## Featured projects
+
+<img src="./assets/intrusion.svg" width="100%" alt="Network intrusion detection with Apache Spark">
+
+<details>
+<summary>Details and stack</summary>
+
+Big Data course project (team of 6) on 2.83M network flows from CICIDS2017.
+- Random Forest on the held-out test set: ROC AUC 0.9989, 95.8% attack recall, 99.2% precision, 0.16% false-positive rate.
+- 4-page Power BI dashboard with about 50 DAX measures.
+
+`PySpark` `MLlib` `Power BI` `DAX`
+
+</details>
 
 <img src="./assets/qflip.svg" width="100%" alt="Qflip: QR ordering and payment platform">
 
@@ -34,19 +52,6 @@ NASA Space Apps Challenge 2026, Cairo (Team Toy Story, 5 members). Offline proto
 - Offline RAG assistant over 393 NASA and CSA passages: right document retrieved for 97% of answerable test questions, with 100% valid citations.
 
 `ESP32-C3` `FastAPI` `SQLite` `Ollama` `ChromaDB`
-
-</details>
-
-<img src="./assets/intrusion.svg" width="100%" alt="Network intrusion detection with Apache Spark">
-
-<details>
-<summary>Details and stack</summary>
-
-Big Data course project (team of 6) on 2.83M network flows from CICIDS2017.
-- Random Forest on the held-out test set: ROC AUC 0.9989, 95.8% attack recall, 99.2% precision, 0.16% false-positive rate.
-- 4-page Power BI dashboard with about 50 DAX measures.
-
-`PySpark` `MLlib` `Power BI` `DAX`
 
 </details>
 
@@ -88,6 +93,12 @@ Team of 8. I selected the components and designed the electrical system.
 | Ethernet Multi-Protocol Gateway | Captures custom UDP datagrams and forwards them over TCP | Arduino, Python |
 
 ## Skills
+
+**Security & networking**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![JWT and RBAC](https://img.shields.io/badge/JWT%20%7C%20RBAC-555555?style=flat-square)
 
 **Languages**
 
