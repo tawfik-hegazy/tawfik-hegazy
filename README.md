@@ -13,7 +13,7 @@ Security work so far:
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy.dev@gmail.com)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tawfik_Hegazy0_0)
 
-## Featured projects
+<img src="./assets/sec-projects.svg" width="100%" alt="Featured projects">
 
 <img src="./assets/intrusion.svg" width="100%" alt="Network intrusion detection with Apache Spark">
 
@@ -92,21 +92,13 @@ Team of 8. I selected the components and designed the electrical system.
 | Educational Center Platform | Course catalog, enrollment and shopping cart | MEAN, JWT |
 | Ethernet Multi-Protocol Gateway | Captures custom UDP datagrams and forwards them over TCP | Arduino, Python |
 
-## Skills
+<img src="./assets/sec-skills.svg" width="100%" alt="Skills">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,angular,nodejs,express,fastapi,mongodb,mysql&perline=11" alt="Python, C++, C, JavaScript, TypeScript, Angular, Node.js, Express, FastAPI, MongoDB, MySQL">
-  <br>
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,git,githubactions,arduino,raspberrypi,sklearn,tailwind,vscode,postman&perline=11" alt="Linux, Kali, Bash, Git, GitHub Actions, Arduino, Raspberry Pi, scikit-learn, Tailwind CSS, VS Code, Postman">
-  <br>
-  <img src="./assets/skills-extra.svg" alt="Apache Spark, Pandas, Wireshark, ESP32, JWT, Jira, Cloudinary, Power BI, Tableau">
-  <br>
-  <img src="./assets/skills-more.svg" alt="SQL, Socket.IO, TCP/IP, CVSS, RBAC, RAG, Docker (learning)">
+  <img src="./assets/skills.svg" width="640" alt="Skills: Python, C++, C, JavaScript, TypeScript, Angular, Node.js, Express, FastAPI, MongoDB, MySQL, Linux, Kali, Bash, Git, GitHub Actions, Arduino, Raspberry Pi, scikit-learn, Tailwind CSS, VS Code, Postman, Apache Spark, Pandas, Wireshark, ESP32, JWT, Jira, Cloudinary, Power BI, Tableau, SQL, Socket.IO, TCP/IP, CVSS, RBAC, RAG with Ollama and ChromaDB, Docker (learning)">
 </p>
 
-<p align="center"><sub>Last row: SQL, Socket.IO, TCP/IP, CVSS, RBAC, RAG with Ollama and ChromaDB, and Docker (learning)</sub></p>
-
-## Experience
+<img src="./assets/sec-experience.svg" width="100%" alt="Experience">
 
 | When | Role | Highlights |
 |---|---|---|
@@ -115,8 +107,12 @@ Team of 8. I selected the components and designed the electrical system.
 | Dec 2025 – May 2026 | Web Development Intern, National Telecommunication Institute | 2 full-stack MEAN apps; JWT auth and role-based access control |
 | Dec 2025 – Present | Programming Instructor & CS Tutor | Taught C++, OOP, algorithms and Arduino to 20+ students |
 
-## Community & competitions
+<img src="./assets/sec-community.svg" width="100%" alt="Community and competitions">
 
 - 👨‍🏫 **ICPC x ECU mentor and ECPC contestant** (Oct 2026 – present): mentored 13 students in C++ data structures
 - 🚀 **NASA Space Apps Challenge** 2026 (AstroVitals) and 2025 ("Is It The Lunch Day?")
 - ✈️ **ICMTC 2025 UAV Challenge**: hardware and component sourcing for an MQ-9-inspired UAV
+
+<img src="./assets/snake.svg" width="100%" alt="A pixel snake slithering across a grid and eating dots">
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. Open to cybersecurity internships.">
