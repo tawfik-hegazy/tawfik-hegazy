@@ -134,6 +134,8 @@ Team of 8. I selected the components and designed the electrical system.
 - 🚀 **NASA Space Apps Challenge** 2026 (AstroVitals) and 2025 ("Is It The Lunch Day?")
 - ✈️ **ICMTC 2025 UAV Challenge**: hardware and component sourcing for an MQ-9-inspired UAV
 
+<img src="./assets/mario.svg" width="100%" alt="A pixel plumber runs, hits a block, types code on a laptop and flies off with a propeller cap">
+
 <img src="./assets/snake.svg" width="100%" alt="A pixel snake slithering across a grid and eating dots">
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. Open to cybersecurity internships.">
