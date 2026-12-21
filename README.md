@@ -11,6 +11,8 @@ Security work so far:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tawfik-hegazy-23229b283)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tawfikhegazy.dev@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0E4435?style=for-the-badge&logo=githubpages&logoColor=white)](https://tawfik-hegazy.github.io/)
+[![CV](https://img.shields.io/badge/Download%20CV-E0A45E?style=for-the-badge&logo=readme&logoColor=black)](https://tawfik-hegazy.github.io/Tawfik_Hegazy_CV.pdf)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tawfik_Hegazy0_0)
 
 <img src="./assets/sec-projects.svg" width="100%" alt="Featured projects">
@@ -25,6 +27,19 @@ Big Data course project (team of 6) on 2.83M network flows from CICIDS2017.
 - 4-page Power BI dashboard with about 50 DAX measures.
 
 `PySpark` `MLlib` `Power BI` `DAX`
+
+</details>
+
+<img src="./assets/profiler.svg" width="100%" alt="Linux sampling profiler in C">
+
+<details>
+<summary>Details and stack</summary>
+
+Systems programming course project (team project, built with AI-assisted development under our direction). It pauses a running Linux program every few milliseconds with `ptrace`, reads its stack and ranks the functions that use the most time.
+- On a test program with a known 75/20/5% split, it measured 76.09/19.87/4.04%, within about one point.
+- Source and write-up: [tawfik-hegazy/sampling-profiler](https://github.com/tawfik-hegazy/sampling-profiler)
+
+`C` `ptrace` `GNU nm` `Linux` `Make`
 
 </details>
 
@@ -98,6 +113,8 @@ Team of 8. I selected the components and designed the electrical system.
   <img src="./assets/skills.svg" width="640" alt="Skills: Python, C++, C, JavaScript, TypeScript, Angular, Node.js, Express, FastAPI, MongoDB, MySQL, Linux, Kali, Bash, Git, GitHub Actions, Arduino, Raspberry Pi, scikit-learn, Tailwind CSS, VS Code, Postman, Apache Spark, Pandas, Wireshark, ESP32, JWT, Jira, Cloudinary, Power BI, Tableau, SQL, Socket.IO, TCP/IP, CVSS, RBAC, RAG with Ollama and ChromaDB, Docker (learning)">
 </p>
 
+<img src="./assets/learning.svg" width="100%" alt="Currently learning: Docker, C and systems programming, cybersecurity and networking">
+
 <img src="./assets/sec-experience.svg" width="100%" alt="Experience">
 
 | When | Role | Highlights |
@@ -106,6 +123,10 @@ Team of 8. I selected the components and designed the electrical system.
 | Aug 2026 | IT Trainee, Petrojet | 44-hour program: networking, firewalls, SAP |
 | Dec 2025 – May 2026 | Web Development Intern, National Telecommunication Institute | 2 full-stack MEAN apps; JWT auth and role-based access control |
 | Dec 2025 – Present | Programming Instructor & CS Tutor | Taught C++, OOP, algorithms and Arduino to 20+ students |
+
+<img src="./assets/sec-certs.svg" width="100%" alt="Certificates and awards">
+
+<img src="./assets/certs.svg" width="100%" alt="Certificates and awards: Data Analysis Using AI, IT training, MEAN stack program, 1st and 2nd place robotics, Excellence and Creativity Award, Galactic Problem Solver">
 
 <img src="./assets/sec-community.svg" width="100%" alt="Community and competitions">
 

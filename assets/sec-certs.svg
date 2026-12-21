@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" role="img" aria-label="Certificates and awards">
+<style>.dr{stroke-dasharray:100;animation:dr 1.2s ease-out both}@keyframes dr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.pl{stroke-dasharray:6 100;stroke-dashoffset:6;animation:pl 3s linear 1.2s infinite backwards}@keyframes pl{from{stroke-dashoffset:-100}to{stroke-dashoffset:6}}
+.led{animation:bk 2.4s ease-in-out infinite}@keyframes bk{50%{opacity:.25}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<circle cx="30" cy="42" r="9" fill="none" stroke="#E0A45E" stroke-width="4"/><circle class="led" cx="30" cy="42" r="3.5" fill="#6FF2AE"/>
+<path d="M39 42 H54" stroke="#E0A45E" stroke-width="4"/>
+<rect x="54" y="14" width="417" height="56" rx="12" fill="#0E4435" stroke="#E0A45E" stroke-width="3"/>
+<text x="262.5" y="50" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="26" font-weight="700" fill="#F3F5EF">Certificates and awards</text>
+<path class="dr" d="M483 42 H940" pathLength="100" fill="none" stroke="#E0A45E" stroke-width="4" stroke-linecap="round"/>
+<path class="pl" d="M483 42 H940" pathLength="100" fill="none" stroke="#6FF2AE" stroke-width="4" stroke-linecap="round"/>
+<circle cx="954" cy="42" r="9" fill="none" stroke="#E0A45E" stroke-width="4"/><circle class="led" cx="954" cy="42" r="3.5" fill="#6FF2AE" style="animation-delay:1.2s"/>
+</svg>
