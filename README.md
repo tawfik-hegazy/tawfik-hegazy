@@ -98,9 +98,13 @@ Team of 8. I selected the components and designed the electrical system.
   <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,angular,nodejs,express,fastapi,mongodb,mysql&perline=11" alt="Python, C++, C, JavaScript, TypeScript, Angular, Node.js, Express, FastAPI, MongoDB, MySQL">
   <br>
   <img src="https://skillicons.dev/icons?i=linux,kali,bash,git,githubactions,arduino,raspberrypi,sklearn,tailwind,vscode,postman&perline=11" alt="Linux, Kali, Bash, Git, GitHub Actions, Arduino, Raspberry Pi, scikit-learn, Tailwind CSS, VS Code, Postman">
+  <br>
+  <img src="./assets/skills-extra.svg" alt="Apache Spark, Pandas, Wireshark, ESP32, JWT, Jira, Cloudinary, Power BI, Tableau">
+  <br>
+  <img src="./assets/skills-more.svg" alt="SQL, Socket.IO, TCP/IP, CVSS, RBAC, RAG, Docker (learning)">
 </p>
 
-Also: ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![JWT and RBAC](https://img.shields.io/badge/JWT%20%7C%20RBAC-555555?style=flat-square) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20%7C%20Ollama%20%7C%20ChromaDB-6E40C9?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+<p align="center"><sub>Last row: SQL, Socket.IO, TCP/IP, CVSS, RBAC, RAG with Ollama and ChromaDB, and Docker (learning)</sub></p>
 
 ## Experience
 
