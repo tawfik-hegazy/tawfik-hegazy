@@ -94,46 +94,13 @@ Team of 8. I selected the components and designed the electrical system.
 
 ## Skills
 
-**Security & networking**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,angular,nodejs,express,fastapi,mongodb,mysql&perline=11" alt="Python, C++, C, JavaScript, TypeScript, Angular, Node.js, Express, FastAPI, MongoDB, MySQL">
+  <br>
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,git,githubactions,arduino,raspberrypi,sklearn,tailwind,vscode,postman&perline=11" alt="Linux, Kali, Bash, Git, GitHub Actions, Arduino, Raspberry Pi, scikit-learn, Tailwind CSS, VS Code, Postman">
+</p>
 
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![JWT and RBAC](https://img.shields.io/badge/JWT%20%7C%20RBAC-555555?style=flat-square)
-
-**Languages**
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![Embedded C](https://img.shields.io/badge/Embedded%20C-555555?style=flat-square)
-
-**Web & backend**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Data & AI**
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG%20%7C%20Ollama%20%7C%20ChromaDB-6E40C9?style=flat-square)
-
-**Embedded & tools**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+Also: ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![JWT and RBAC](https://img.shields.io/badge/JWT%20%7C%20RBAC-555555?style=flat-square) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20%7C%20Ollama%20%7C%20ChromaDB-6E40C9?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 ## Experience
 
