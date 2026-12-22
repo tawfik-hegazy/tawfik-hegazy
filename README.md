@@ -121,8 +121,8 @@ Team of 8. I selected the components and designed the electrical system.
 |---|---|---|
 | Aug – Sep 2026 | Data Analysis Using AI Trainee, Orange Digital Center Egypt & D-HUB | Churn model on 7,043 records; minority-class recall from 52% to 80% |
 | Aug 2026 | IT Trainee, Petrojet | 44-hour program: networking, firewalls, SAP |
-| Dec 2025 – May 2026 | Web Development Intern, National Telecommunication Institute | 2 full-stack MEAN apps; JWT auth and role-based access control |
 | Dec 2025 – Present | Programming Instructor & CS Tutor | Taught C++, OOP, algorithms and Arduino to 20+ students |
+| Jun – Sep 2025 | Web Development Intern, National Telecommunication Institute | 2 full-stack MEAN apps; JWT auth and role-based access control |
 
 <img src="./assets/sec-certs.svg" width="100%" alt="Certificates and awards">
 
